@@ -8,7 +8,17 @@
 
 Currently working as a **Full-Stack Developer at Codex-It**, primarily using NestJS and React.
 
+<p align="center">
+  <a href="#about-me">About Me</a> &nbsp;•&nbsp;
+  <a href="#tech-stack">Stack</a> &nbsp;•&nbsp;
+  <a href="#current-projects">Projects</a> &nbsp;•&nbsp;
+  <a href="#academic-projects">Academic</a> &nbsp;•&nbsp;
+  <a href="#github-statistics">Statistics</a>
+</p>
+
 ---
+
+<a name="about-me"></a>
 
 ## 🔍 About Me
 
@@ -22,6 +32,8 @@ Currently working as a **Full-Stack Developer at Codex-It**, primarily using Nes
 I enjoy understanding how things work under the hood, exploring new technologies and building practical tools.
 
 ---
+
+<a name="tech-stack"></a>
 
 ## 🛠️ Tech Stack
 
@@ -46,6 +58,8 @@ I enjoy understanding how things work under the hood, exploring new technologies
 **Currently exploring:** RabbitMQ, BullMQ, advanced backend architecture and Rust ecosystem.
 
 ---
+
+<a name="current-projects"></a>
 
 ## 🚀 Current Projects
 
@@ -83,6 +97,8 @@ The main idea is to eliminate repetitive setup and spend more time on actual dev
 
 ---
 
+<a name="academic-projects"></a>
+
 ## 🎓 Academic Projects
 
 **HSE University**
@@ -98,6 +114,8 @@ Programming languages:
 **Repositories:** [HSE_ACOS_Lab](https://github.com/R1sen13/HSE_ACOS_Lab) · [HSE_Java_Labs](https://github.com/R1sen13/HSE_Java_Labs)
 
 ---
+
+<a name="github-statistics"></a>
 
 ## 📊 GitHub Statistics
 
