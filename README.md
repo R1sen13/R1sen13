@@ -1,4 +1,4 @@
-# Hey, I'm Risen 👋
+# Welcome to my GitHub
 
 ### Backend-focused Full-Stack Developer
 
@@ -8,7 +8,7 @@ Currently working as a **Full-Stack Developer at Codex-It**, primarily using Typ
 
 ---
 
-## About Me
+## 🔍 About Me
 
 - Full-Stack Developer at **Codex-It**
 - Backend development with **TypeScript & NestJS**
@@ -103,5 +103,5 @@ Technologies:
 ---
 
 <p align="center">
-  <i>Always learning. Always building. Always improving.</i>
+  <i> ⬇ Favourite repos below ⬇ </i>
 </p>
