@@ -26,18 +26,20 @@ I enjoy understanding how things work under the hood, exploring new technologies
 ### Main Stack
 
 <p>
-  <img src="[https://skillicons.dev/icons?i=ts,nodejs,nestjs,react](https://skillicons.dev/icons?i=ts,nodejs,nestjs,react)" />
+  <img src="https://skillicons.dev/icons?i=ts,nodejs,nestjs,react" />
 </p>
 
 ### Databases & Infrastructure
 
 <p>
-  <img src="[https://skillicons.dev/icons?i=postgres,redis,docker,git,bash](https://skillicons.dev/icons?i=postgres,redis,docker,git,bash)" />
+  <img src="https://skillicons.dev/icons?i=postgres,redis,docker,git,bash" />
 </p>
 
 ### Other Languages & Technologies
 
-<p>   <img src="[https://skillicons.dev/icons?i=python,fastapi,rust,java](https://skillicons.dev/icons?i=python,fastapi,rust,java)" /> </p>
+<p>
+  <img src="https://skillicons.dev/icons?i=python,fastapi,rust,java" />
+</p>
 
 **Currently exploring:** RabbitMQ, BullMQ, advanced backend architecture and Rust ecosystem.
 
@@ -99,10 +101,13 @@ Technologies:
 
 ## 📊 GitHub Statistics
 
-<p align="center">   <img height="165" src="[https://github-readme-stats.vercel.app/api?username=R1sen13&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github](https://github-readme-stats.vercel.app/api?username=R1sen13\&show_icons=true\&hide_border=true\&theme=tokyonight\&rank_icon=github)" />   <img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=R1sen13&layout=compact&hide_border=true&theme=tokyonight](https://github-readme-stats.vercel.app/api/top-langs/?username=R1sen13\&layout=compact\&hide_border=true\&theme=tokyonight)" /> </p>
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=R1sen13&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=R1sen13&layout=compact&hide_border=true&theme=tokyonight" />
+</p>
 
 ---
 
 <p align="center">
-  <i> ⬇ Favourite repos below ⬇ \</i>
+  ⬇ Favourite repos below ⬇
 </p>
