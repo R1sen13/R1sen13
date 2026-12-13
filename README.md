@@ -78,6 +78,8 @@ Example project presets:
 
 The main idea is to eliminate repetitive setup and spend more time on actual development.
 
+**Repositorie:** `rust-training`
+
 ---
 
 ## 🎓 Academic Projects
@@ -90,6 +92,8 @@ Technologies:
 - Java
 - Python
 - Bash
+
+**Repositories:** `HSE_ACOS_Lab` · `HSE_Java_Labs`
 
 ---
 
