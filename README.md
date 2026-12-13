@@ -6,7 +6,7 @@
 
 ### Full-Stack Developer
 
-Currently working as a **Full-Stack Developer at Codex-It**, primarily using TypeScript, NestJS and React.
+Currently working as a **Full-Stack Developer at Codex-It**, primarily using NestJS and React.
 
 ---
 
@@ -75,9 +75,7 @@ Planned features:
 - Automatic removal of unnecessary default tests.
 - Generation of `.env.example` files.
 - Configurable project initialization.
-  Example project presets:
-- `back-start-training`
-- `front-start-training`
+  Example project presets may be found in repos [backend-training](https://github.com/R1sen13/backend_training) & [frontend-training](https://github.com/R1sen13/frontend_training)
 
 The main idea is to eliminate repetitive setup and spend more time on actual development.
 
@@ -91,7 +89,7 @@ The main idea is to eliminate repetitive setup and spend more time on actual dev
 
 University projects and laboratory assignments focused on software development and computer science.
 
-Technologies:
+Programming languages:
 
 - Java
 - Python
