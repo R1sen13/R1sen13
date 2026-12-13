@@ -1,8 +1,6 @@
 # Welcome to my GitHub
 
-### Backend-focused Full-Stack Developer
-
-I build web applications, explore backend architecture and create tools that make development easier.
+### Full-Stack Developer
 
 Currently working as a **Full-Stack Developer at Codex-It**, primarily using TypeScript, NestJS and React.
 
