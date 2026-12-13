@@ -25,21 +25,19 @@ I enjoy understanding how things work under the hood, exploring new technologies
 
 ### Main Stack
 
-<p>
-  <img src="https://skillicons.dev/icons?i=ts,nodejs,nestjs,react" />
-</p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=ts,nodejs,nestjs,react](https://skillicons.dev/icons?i=ts,nodejs,nestjs,react)" />
+\</p>
 
 ### Databases & Infrastructure
 
-<p>
-  <img src="https://skillicons.dev/icons?i=postgres,redis,docker,git,bash" />
-</p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=postgres,redis,docker,git,bash](https://skillicons.dev/icons?i=postgres,redis,docker,git,bash)" />
+\</p>
 
 ### Other Languages & Technologies
 
-<p>
-  <img src="https://skillicons.dev/icons?i=python,fastapi,rust,java" />
-</p>
+\<p>   \<img src="[https://skillicons.dev/icons?i=python,fastapi,rust,java](https://skillicons.dev/icons?i=python,fastapi,rust,java)" /> \</p>
 
 **Currently exploring:** RabbitMQ, BullMQ, advanced backend architecture and Rust ecosystem.
 
@@ -52,12 +50,13 @@ I enjoy understanding how things work under the hood, exploring new technologies
 A full-stack application designed to organize and connect knowledge.
 
 The idea is to create a personal knowledge space where users can:
+
 - Create and manage notes, theoretical materials and documents.
 - Connect related materials with each other.
 - Build a structured knowledge graph, similar to a mind map.
 - Navigate between interconnected pieces of information.
 
-**Repositories:** `connexio-back` · `connexio-front`
+**Repositories:** [connexio-back](https://github.com/R1sen13/connexio_back) · [connexio-front](https://github.com/R1sen13/connexio_front)
 
 ### 🦀 Rust Project Scaffolding CLI
 
@@ -66,19 +65,19 @@ A command-line tool written in Rust for quickly bootstrapping backend and fronte
 The goal is to create ready-to-use project templates with a single command and configurable development tools.
 
 Planned features:
+
 - Framework selection for backend and frontend.
 - Database integration setup (including Prisma).
 - Automatic removal of unnecessary default tests.
 - Generation of `.env.example` files.
 - Configurable project initialization.
-
-Example project presets:
+  Example project presets:
 - `back-start-training`
 - `front-start-training`
 
 The main idea is to eliminate repetitive setup and spend more time on actual development.
 
-**Repository:** `rust-training`
+**Repository:** [Toolorem](https://github.com/R1sen13/Toolorem)
 
 ---
 
@@ -89,23 +88,21 @@ The main idea is to eliminate repetitive setup and spend more time on actual dev
 University projects and laboratory assignments focused on software development and computer science.
 
 Technologies:
+
 - Java
 - Python
 - Bash
 
-**Repositories:** `HSE_ACOS_Lab` · `HSE_Java_Labs`
+**Repositories:** [HSE_ACOS_Lab](https://github.com/R1sen13/HSE_ACOS_Lab) · [HSE_Java_Labs](https://github.com/R1sen13/HSE_Java_Labs)
 
 ---
 
 ## 📊 GitHub Statistics
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=R1sen13&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=R1sen13&layout=compact&hide_border=true&theme=tokyonight" />
-</p>
+\<p align="center">   \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=R1sen13&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github](https://github-readme-stats.vercel.app/api?username=R1sen13\&show_icons=true\&hide_border=true\&theme=tokyonight\&rank_icon=github)" />   \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=R1sen13&layout=compact&hide_border=true&theme=tokyonight](https://github-readme-stats.vercel.app/api/top-langs/?username=R1sen13\&layout=compact\&hide_border=true\&theme=tokyonight)" /> \</p>
 
 ---
 
-<p align="center">
-  <i> ⬇ Favourite repos below ⬇ </i>
-</p>
+\<p align="center">
+&#x20; \<i> ⬇ Favourite repos below ⬇ \</i>
+\</p>
