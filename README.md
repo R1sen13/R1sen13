@@ -78,7 +78,7 @@ Example project presets:
 
 The main idea is to eliminate repetitive setup and spend more time on actual development.
 
-**Repositorie:** `rust-training`
+**Repository:** `rust-training`
 
 ---
 
