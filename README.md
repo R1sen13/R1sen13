@@ -26,7 +26,7 @@ Currently working as a **Full-Stack Developer at Codex-It**, primarily using Nes
 - Backend development with **TypeScript & NestJS**
 - Frontend development with **React**
 - Actively learning **Rust** and systems programming
-- Backend infrastructure: **Redis, RabbitMQ, BullMQ**
+- Backend infrastructure: **Redis, RabbitMQ, BullMQ, Minio**
 - Computer Science student at **HSE University**
 
 I enjoy understanding how things work under the hood, exploring new technologies and building practical tools.
